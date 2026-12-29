@@ -2,6 +2,13 @@
 
 各平台最新公开安装包与校验文件见[下载与安装](docs/downloads.md)。
 
+## v0.1.24 · 2026-12-29
+
+[Windows x64 正式版](https://github.com/token-hunter/CrewVela/releases/tag/v0.1.24)。
+
+- 本次将 v0.1.24 Beta 转为正式版，保留 Bot 定时任务管理和聊天内选择工作目录的功能。
+- 已安装 Windows Beta 版的用户可以通过应用内更新升级。正式版默认只接收后续正式版本。
+
 ## v0.1.24 Beta · 2026-12-19
 
 [Windows x64 Beta 发布说明](https://github.com/token-hunter/CrewVela/releases/tag/v0.1.24-beta.20261219)。
